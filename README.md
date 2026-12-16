@@ -234,3 +234,163 @@ BCA Student | Aspiring Full Stack Developer
 ---
 
 ⭐ If you find this repository useful, feel free to explore and practice!
+# MongoDB Practice Questions
+
+### 1. Find all students.
+
+```javascript
+db.students.find()
+```
+
+### 2. Find the student whose name is "Rahul".
+
+```javascript
+db.students.find({
+    name: "Rahul"
+})
+```
+
+### 3. Find all students who belong to the "MERN Stack" course.
+
+```javascript
+db.students.find({
+    course: "MERN Stack"
+})
+```
+
+### 4. Find all students whose age is 20.
+
+```javascript
+db.students.find({
+    age: 20
+})
+```
+
+### 5. Display only the names of all students.
+
+```javascript
+db.students.find(
+    {},
+    {
+        name: 1,
+        _id: 0
+    }
+)
+```
+
+### 6. Display only the name and course of all students.
+
+```javascript
+db.students.find(
+    {},
+    {
+        name: 1,
+        course: 1,
+        _id: 0
+    }
+)
+```
+
+### 7. Find the students whose city is "Chennai".
+
+```javascript
+db.students.find({
+    city: "Chennai"
+})
+```
+
+### 8. Find all students from "Coimbatore" and display only their names.
+
+```javascript
+db.students.find(
+    {
+        city: "Coimbatore"
+    },
+    {
+        name: 1,
+        _id: 0
+    }
+)
+```
+
+### 9. Find one student from the "Java Full Stack" course and display only their name and city.
+
+```javascript
+db.students.findOne(
+    {
+        course: "Java Full Stack"
+    },
+    {
+        name: 1,
+        city: 1,
+        _id: 0
+    }
+)
+```
+
+### 10. Find all students and hide the `_id` field.
+
+```javascript
+db.students.find(
+    {},
+    {
+        _id: 0
+    }
+)
+```
+
+### 11. Find all students from Chennai and display only their name and course.
+
+```javascript
+db.students.find(
+    {
+        city: "Chennai"
+    },
+    {
+        name: 1,
+        course: 1,
+        _id: 0
+    }
+)
+```
+
+### 12. Find one student whose age is 21.
+
+```javascript
+db.students.findOne({
+    age: 21
+})
+```
+
+### 13. Display only the name and age of all students.
+
+```javascript
+db.students.find(
+    {},
+    {
+        name: 1,
+        age: 1,
+        _id: 0
+    }
+)
+```
+
+### 14. Find all students enrolled in the Python course.
+
+```javascript
+db.students.find({
+    course: "Python"
+})
+```
+
+### 15. Display only the course names of all students.
+
+```javascript
+db.students.find(
+    {},
+    {
+        course: 1,
+        _id: 0
+    }
+)
+```
